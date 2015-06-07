@@ -1,7 +1,7 @@
 Welcome to the MakeAllZips wiki!
 ---
 
-## How to get it done faster?
+### How to get it done faster?
 
 * Multi threading
 * Running on multiple servers. (Split and conquer)
